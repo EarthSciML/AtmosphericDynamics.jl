@@ -38,12 +38,12 @@
 <polyline clip-path="url(#clip391)" style="stroke:#000000; stroke-linecap:round; stroke-linejoin:round; stroke-width:4; stroke-opacity:1; fill:none" points="387.676,153.712 387.676,1374.14 777.298,1374.14 777.298,153.712 387.676,153.712 "/>
 <path clip-path="url(#clip391)" d="M874.704 357.578 L874.704 1374.14 L1264.33 1374.14 L1264.33 357.578 L874.704 357.578 L874.704 357.578  Z" fill="#0000ff" fill-rule="evenodd" fill-opacity="1"/>
 <polyline clip-path="url(#clip391)" style="stroke:#000000; stroke-linecap:round; stroke-linejoin:round; stroke-width:4; stroke-opacity:1; fill:none" points="874.704,357.578 874.704,1374.14 1264.33,1374.14 1264.33,357.578 874.704,357.578 "/>
-<path clip-path="url(#clip391)" d="M1361.73 1267.24 L1361.73 1374.14 L1751.35 1374.14 L1751.35 1267.24 L1361.73 1267.24 L1361.73 1267.24  Z" fill="#ffa500" fill-rule="evenodd" fill-opacity="1"/>
+<path clip-path="url(#clip391)" d="M1361.73 1267.24 L1361.73 1374.14 L1751.35 1374.14 L1751.35 1267.24 L1361.73 1267.24 L1361.73 1267.24  Z" fill="#edffff" fill-rule="evenodd" fill-opacity="1"/>
 <polyline clip-path="url(#clip391)" style="stroke:#000000; stroke-linecap:round; stroke-linejoin:round; stroke-width:4; stroke-opacity:1; fill:none" points="1361.73,1267.24 1361.73,1374.14 1751.35,1374.14 1751.35,1267.24 1361.73,1267.24 "/>
 <path clip-path="url(#clip391)" d="M1848.76 1278 L1848.76 1374.14 L2238.38 1374.14 L2238.38 1278 L1848.76 1278 L1848.76 1278  Z" fill="#00ffff" fill-rule="evenodd" fill-opacity="1"/>
 <polyline clip-path="url(#clip391)" style="stroke:#000000; stroke-linecap:round; stroke-linejoin:round; stroke-width:4; stroke-opacity:1; fill:none" points="1848.76,1278 1848.76,1374.14 2238.38,1374.14 2238.38,1278 1848.76,1278 "/>
 <circle clip-path="url(#clip391)" style="fill:#ff0000; stroke:none; fill-opacity:0" cx="582.487" cy="153.712" r="2"/>
 <circle clip-path="url(#clip391)" style="fill:#0000ff; stroke:none; fill-opacity:0" cx="1069.51" cy="357.578" r="2"/>
-<circle clip-path="url(#clip391)" style="fill:#ffa500; stroke:none; fill-opacity:0" cx="1556.54" cy="1267.24" r="2"/>
+<circle clip-path="url(#clip391)" style="fill:#edffff; stroke:none; fill-opacity:0" cx="1556.54" cy="1267.24" r="2"/>
 <circle clip-path="url(#clip391)" style="fill:#00ffff; stroke:none; fill-opacity:0" cx="2043.57" cy="1278" r="2"/>
 </svg>
